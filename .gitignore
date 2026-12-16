@@ -1,0 +1,4 @@
+.env
+/stm-taxibus-mcp
+*.test
+coverage.out
